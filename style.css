@@ -1,0 +1,115 @@
+/* Variables generales de color y tipografía */
+:root {
+    --color-primario: #1f2937;
+    --color-acento: #d9534f;
+    --color-fondo: #f4f4f4;
+    --color-texto: #333333;
+    --color-blanco: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* Cabecera */
+.cabecera {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    padding: 1rem 1.5rem;
+}
+
+.cabecera-contenido {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.navegacion {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navegacion a {
+    color: var(--color-blanco);
+    text-decoration: none;
+}
+
+/* Sección principal de portada adaptable sin media queries */
+.portada {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 70vh;
+    padding: 3rem 1.5rem;
+    background-color: var(--color-fondo);
+}
+
+.portada-contenido {
+    max-width: 750px;
+    width: 100%;
+}
+
+.portada-contenido h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: var(--color-primario);
+}
+
+.portada-contenido p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+/* Botones de llamada a la acción */
+.portada-botones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btn-principal,
+.btn-secundario {
+    display: inline-block;
+    padding: 0.85rem 1.75rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-principal {
+    background-color: var(--color-acento);
+    color: var(--color-blanco);
+}
+
+.btn-secundario {
+    border: 2px solid var(--color-acento);
+    color: var(--color-acento);
+}
+
+/* Pie / Contacto */
+.pie {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 1.5rem;
+}
