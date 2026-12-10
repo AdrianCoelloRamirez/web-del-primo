@@ -1,0 +1,373 @@
+/* Paleta y estilos base compartidos (sin media queries ni JS) */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1f2933;
+  background-color: #f7f8f5;
+}
+
+/* Enlaces e imágenes */
+a {
+  color: #1b5e43;
+}
+
+a:hover,
+a:focus {
+  color: #12402d;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Contenedor central */
+.contenedor {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Cabecera y navegación */
+.cabecera {
+  background-color: #1b5e43;
+  color: #ffffff;
+  padding: 16px 0;
+}
+
+.cabecera-interior {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.marca-nombre {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.marca-subtitulo {
+  margin: 2px 0 0 0;
+  font-size: 0.9rem;
+  color: #d9efe5;
+}
+
+.navegacion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+
+.navegacion a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 8px;
+}
+
+.navegacion a:hover,
+.navegacion a:focus {
+  background-color: #12402d;
+  border-radius: 4px;
+}
+
+/* Secciones principales */
+main {
+  padding: 32px 0 64px 0;
+}
+
+section {
+  margin-bottom: 44px;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 14px;
+  font-size: 1.6rem;
+  color: #1b5e43;
+}
+
+h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 1.15rem;
+  color: #1f2933;
+}
+
+/* Portada / Hero */
+.portada {
+  background-color: #ffffff;
+  border: 1px solid #d7ded9;
+  border-left: 6px solid #d97724;
+  border-radius: 6px;
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.portada h2 {
+  font-size: 2rem;
+  color: #1f2933;
+}
+
+.boton-accion {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 20px;
+  background-color: #d97724;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.boton-accion:hover,
+.boton-accion:focus {
+  background-color: #b55d14;
+  color: #ffffff;
+}
+
+/* Bloque promocional integrado (sin ventanas emergentes) */
+.aviso-revision {
+  background-color: #fff6eb;
+  border: 1px solid #ecc69c;
+  border-radius: 6px;
+  padding: 18px 22px;
+  margin-bottom: 40px;
+}
+
+.aviso-revision p {
+  margin: 6px 0;
+}
+
+/* Servicios (Flexbox adaptable) */
+.rejilla-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tarjeta {
+  flex: 1 1 240px;
+  background-color: #ffffff;
+  border: 1px solid #d7ded9;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+/* Etapas del taller */
+.lista-pasos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-left: 0;
+  list-style: none;
+  margin: 0;
+}
+
+.paso {
+  flex: 1 1 220px;
+  background-color: #ffffff;
+  border: 1px solid #d7ded9;
+  border-top: 4px solid #1b5e43;
+  border-radius: 6px;
+  padding: 18px;
+}
+
+/* Galería de ejemplos (Grid adaptable sin media queries) */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta-ejemplo {
+  background-color: #ffffff;
+  border: 1px solid #d7ded9;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.tarjeta-ejemplo figure {
+  margin: 0 0 12px 0;
+}
+
+.tarjeta-ejemplo figcaption {
+  font-size: 0.85rem;
+  color: #4b5563;
+  margin-top: 6px;
+}
+
+/* Tablas accesibles y legibles en espacios estrechos */
+.tabla-envoltura {
+  width: 100%;
+  overflow-x: auto;
+  background-color: #ffffff;
+  border: 1px solid #d7ded9;
+  border-radius: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 460px;
+}
+
+caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: bold;
+  padding: 12px 16px;
+  background-color: #eef4f0;
+  color: #1f2933;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  text-align: left;
+  border-top: 1px solid #e2e8e4;
+}
+
+th {
+  background-color: #f7f8f5;
+  color: #1f2933;
+}
+
+.estado-cerrado {
+  color: #8a2c1c;
+  font-weight: bold;
+}
+
+.nota-provisional {
+  font-size: 0.9rem;
+  color: #4b5563;
+  margin-top: 10px;
+}
+
+/* Preguntas frecuentes visibles sin JS */
+.faq-item {
+  background-color: #ffffff;
+  border: 1px solid #d7ded9;
+  border-radius: 6px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+}
+
+.faq-item h3 {
+  color: #1b5e43;
+}
+
+.faq-item p {
+  margin-bottom: 0;
+}
+
+/* Contacto y formulario simulado */
+.contacto-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.contacto-info,
+.formulario-simulacion {
+  flex: 1 1 300px;
+  background-color: #ffffff;
+  border: 1px solid #d7ded9;
+  border-radius: 6px;
+  padding: 22px;
+}
+
+.campo {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #9aa5b1;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: #ffffff;
+}
+
+button[type="submit"] {
+  padding: 11px 18px;
+  background-color: #1b5e43;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+  background-color: #12402d;
+}
+
+/* Pie de página */
+.pie-pagina {
+  background-color: #1f2933;
+  color: #e4e7eb;
+  padding: 28px 0;
+}
+
+.pie-interior {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.pie-pagina a {
+  color: #a7f3d0;
+}
+
+/* Enlace interno para subir sin JS y sin tapar contenido */
+.volver-arriba-contenedor {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+}
+
+.volver-arriba {
+  display: inline-block;
+  padding: 8px 12px;
+  background-color: #1b5e43;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border-radius: 4px;
+  border: 1px solid #ffffff;
+}
+
+.volver-arriba:hover,
+.volver-arriba:focus {
+  background-color: #12402d;
+}
