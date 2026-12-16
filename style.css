@@ -145,6 +145,13 @@ a { color: inherit; }
 .municipios li { padding: 6px 0; break-inside: avoid; }
 .foto { display: block; width: 100%; max-width: 420px; height: auto; border: 2px solid var(--tinta); }
 
+.colaboradores { display: flex; flex-wrap: wrap; gap: 24px 48px; }
+.colaboradores article { flex: 1 1 260px; padding-left: 18px; border-left: 6px solid var(--cobre); }
+.colaboradores h3 { margin: 0 0 6px; font-size: 22px; }
+.colaboradores p { margin: 0 0 8px; }
+.colaboradores a { display: inline-block; padding: 8px 0; font-weight: 600; }
+.colaboradores-nota { margin: 20px 0 0; font-size: 14px; color: var(--tinta-2); }
+
 .pregunta { border-top: 1px solid var(--linea-2); }
 .pregunta:last-of-type { border-bottom: 1px solid var(--linea-2); }
 .pregunta summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; font-weight: 600; font-size: 18px; }
