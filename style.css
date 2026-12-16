@@ -111,6 +111,14 @@ a { color: inherit; }
 .seccion h2 { font-size: clamp(34px, 7vw, 54px); margin: 0 0 14px; }
 .entrada { max-width: 56ch; margin: 0 0 24px; }
 
+/* ---------- tablas (horario y precios): si no caben, se desplazan dentro de su caja ---------- */
+.tabla-caja { max-width: 760px; overflow-x: auto; }
+.tabla { width: 100%; border-collapse: collapse; border: 2px solid var(--tinta); }
+.tabla caption { padding: 0 0 10px; text-align: left; font-size: 15px; color: var(--tinta-2); }
+.tabla th, .tabla td { padding: 12px 14px; text-align: left; vertical-align: top; border-top: 1px solid var(--linea-2); }
+.tabla thead th { background: var(--tinta); color: #fff; }
+.tabla tbody th { font-weight: 600; }
+
 .servicios { display: flex; flex-wrap: wrap; gap: 20px; }
 .servicios-grupo { flex: 1 1 260px; min-width: 0; padding: 20px; border: 2px solid var(--tinta); background: var(--papel-2); }
 .servicios-grupo h3 { margin: 0 0 12px; }
