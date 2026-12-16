@@ -126,6 +126,16 @@ a { color: inherit; }
 .averia-fuga { background: var(--tinta); color: #fff; --agua-relleno: #2A5683; }
 .nota-pendiente { font-size: 14px; color: var(--tinta-2); margin-top: 14px; }
 
+/* pasos del trabajo, unidos por un tramo de tubería (el borde de cobre) */
+.proceso { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 40px 0; margin: 34px 0 0; padding: 0; list-style: none; counter-reset: paso; }
+.proceso li { position: relative; padding: 28px 22px 0 0; border-top: 6px solid var(--cobre); counter-increment: paso; }
+.proceso li::before {
+  content: counter(paso); position: absolute; left: 0; top: -20px; width: 34px; height: 34px;
+  display: grid; place-items: center; background: var(--tinta); color: #fff; font-weight: 700;
+}
+.proceso h3 { margin: 0 0 6px; }
+.proceso p { margin: 0; }
+
 .precios { margin: 0; border: 2px solid var(--tinta); max-width: 640px; }
 .precios div { display: flex; justify-content: space-between; gap: 16px; padding: 14px 18px; border-top: 1px solid var(--linea-2); }
 .precios div:first-child { border-top: 0; }
