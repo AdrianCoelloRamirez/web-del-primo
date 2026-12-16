@@ -357,6 +357,18 @@ html:not(.animar) .boton::before, html:not(.animar) .averia::before, html:not(.a
 .testimonio-quien { display: flex; align-items: center; gap: 10px; }
 .testimonio-ini { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--tinta); color: #fff; font: 700 14px/1 var(--texto); }
 .testimonio:nth-child(even) .testimonio-ini { background: var(--cobre-txt); }
+/* Entrada suave: al llegar a la sección (.vista), las tarjetas aparecen una vez, una detrás de otra,
+   y se quedan quietas. El :not(:has()) evita repetirla al subir desde una sección posterior. */
+.animar #resenas.vista:not(:has(~ .vista)) .testimonio { animation: aparece-resena .5s var(--espera, 0s) ease-out backwards; }
+.testimonio:nth-child(2) { --espera: .09s; }
+.testimonio:nth-child(3) { --espera: .18s; }
+.testimonio:nth-child(4) { --espera: .27s; }
+.testimonio:nth-child(5) { --espera: .36s; }
+.testimonio:nth-child(6) { --espera: .45s; }
+.testimonio:nth-child(7) { --espera: .54s; }
+.testimonio:nth-child(8) { --espera: .63s; }
+.testimonio:nth-child(9) { --espera: .72s; }
+@keyframes aparece-resena { from { opacity: 0; transform: translateY(24px); } }
 .testimonio figcaption { display: flex; flex-direction: column; font-size: 14px; line-height: 1.25; }
 .testimonio figcaption span { font-size: 13px; color: var(--tinta-2); }
 .testimonio blockquote { margin: 10px 0 0; font-size: 15px; line-height: 1.4; }
