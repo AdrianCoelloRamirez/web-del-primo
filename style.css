@@ -40,7 +40,6 @@ a { color: inherit; }
   outline-offset: 1px;
   padding: 0 .2em;
 }
-.aviso-maqueta { background: var(--tinta); color: #fff; font: 600 12px/1.3 var(--texto); text-align: center; padding: 6px 12px; }
 
 .contenedor { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 .titular { font-family: var(--titular); font-stretch: 75%; font-weight: 700; text-transform: uppercase; line-height: .95; letter-spacing: .005em; }
@@ -52,7 +51,6 @@ a { color: inherit; }
 .marca svg { flex: none; }
 .marca b { font-family: var(--titular); font-stretch: 75%; font-size: 22px; text-transform: uppercase; }
 .cabecera-tel { display: none; text-decoration: none; font-family: var(--titular); font-stretch: 75%; font-size: 26px; font-weight: 700; }
-.cabecera-tel span:first-child { font: 600 13px/1 var(--texto); margin-right: 8px; }
 @media (min-width: 900px) { .cabecera-tel { display: block; } }
 
 /* ---------- franja de campaña (no bloquea nada) ---------- */
