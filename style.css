@@ -412,3 +412,20 @@ html:not(.animar) .boton::before, html:not(.animar) .averia::before, html:not(.a
 .testimonio figcaption { display: flex; flex-direction: column; font-size: 14px; line-height: 1.25; }
 .testimonio figcaption span { font-size: 13px; color: var(--tinta-2); }
 .testimonio blockquote { margin: 10px 0 0; font-size: 15px; line-height: 1.4; }
+.lienzo { position: relative; }
+.lienzo > span { position: absolute; display: block; }
+/* Etiqueta visible del esquema (sin alterar las piezas animadas) */
+.lienzo { position: relative; padding-top: 28px; }
+.esquema-etiqueta {
+  top: 6px;
+  left: 10px;
+  z-index: 2;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--tinta-2);
+  background: var(--papel);
+  border: 1px solid var(--linea-2);
+  border-radius: 4px;
+}
