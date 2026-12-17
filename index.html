@@ -17,7 +17,6 @@
 </head>
 <body>
     <a class="saltar" href="#contenido">Saltar al contenido</a>
-    <div class="aviso-maqueta">DEMO · teléfono, NIF, dirección, precios y reseñas son datos de ejemplo, no reales</div>
     <button class="demo" type="button" onclick="location.hash = 'anim'; location.reload();">▶ Ver animación (demo)</button>
 
     <!-- Cabecera -->
@@ -27,16 +26,16 @@
                 <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1.5" y="1.5" width="31" height="31" fill="none" stroke="#16324F" stroke-width="2.5"/><path d="M8 25V15h10v-5h8" fill="none" stroke="#B4622D" stroke-width="4"/><path d="M18 6l4 4-4 4zM26 6l-4 4 4 4z" fill="#16324F"/></svg>
                 <b>Lampistería del Primo</b>
             </a>
-            <a class="cabecera-tel" href="tel:+34000000000"><span>Llama:</span><span>000 000 000</span></a>
+            <a class="cabecera-tel" href="tel:+34000000000">Llámame</a>
         </div>
         <div class="caudal" aria-hidden="true"><span></span></div>
     </header>
 
-    <!-- Descuento (ejemplo) -->
-    <aside class="descuento" aria-label="Descuento">
+    <!-- Campaña de revisión: texto y enlace, sin descuentos -->
+    <aside class="campana" aria-label="Campaña de revisión">
         <div class="contenedor">
-            <p><b>−25 %</b> en tu primera reparación <span class="descuento-cond">· en mano de obra, hasta el 31/01</span></p>
-            <a class="descuento-boton" href="https://wa.me/34000000000?text=Hola%2C%20quiero%20el%2025%20%25%20de%20descuento%20en%20mi%20primera%20reparaci%C3%B3n.">Pedirlo</a>
+            <p><b>Revisión antes de las fiestas</b> <span class="campana-cond">· luces, enchufes, grifos y cisterna en una sola visita</span></p>
+            <a class="campana-boton" href="#servicios">Ver servicios</a>
         </div>
     </aside>
 
@@ -48,14 +47,14 @@
                     <p class="portada-zona">Lampista en Barcelona y alrededores</p>
                     <h1 class="titular">¿<span class="fuga">Fuga<span class="gotera" aria-hidden="true"></span></span>, atasco o sin agua caliente?</h1>
                     <p class="portada-sub">Llámame o mándame una foto por WhatsApp y lo miramos.</p>
-                    <p class="portada-horario">Lunes a sábado, de 8 a 20 h · Urgencias 24 h</p>
+                    <p class="portada-horario"><a href="#horario">Lunes a sábado, de 8 a 20 h</a></p>
 
                     <div class="botones">
-                        <a class="boton boton-llamar" id="llamar" href="tel:+34000000000" aria-label="Llamar al 000 000 000"><span class="numero">000 000 000</span></a>
+                        <a class="boton boton-llamar" id="llamar" href="tel:+34000000000"><span class="numero">Llamar ahora</span></a>
                         <a class="boton boton-wa" href="https://wa.me/34000000000?text=Hola%2C%20tengo%20una%20aver%C3%ADa.%20Te%20mando%20una%20foto%3A">WhatsApp <span>· mándame una foto</span></a>
                     </div>
 
-                    <a class="resenas-enlace" href="#resenas">4,9 en Google · 120 reseñas (ejemplo)</a>
+                    <a class="resenas-enlace" href="#resenas">Lo que cuentan los clientes</a>
                 </div>
 
                 <figure class="esquema">
@@ -133,6 +132,7 @@
                         </ul>
                     </div>
                 </div>
+                <p><strong>Revisión antes de las fiestas:</strong> miro luces, enchufes, grifos y cisterna, y te digo qué conviene arreglar.</p>
             </div>
         </section>
 
@@ -150,6 +150,20 @@
                     <a class="averia" href="https://wa.me/34000000000?text=Hola%2C%20tengo%20una%20aver%C3%ADa.%20Te%20mando%20una%20foto%3A">Otra cosa</a>
                 </div>
                 <p class="nota-pendiente">También instalaciones nuevas, cambio de bañera por plato de ducha y reformas pequeñas de baño y cocina.</p>
+                <p>¿No sabes si es grave? Mira <a href="consejos.html">cuándo conviene llamar a un profesional</a>.</p>
+            </div>
+        </section>
+
+        <!-- Cómo trabajo -->
+        <section class="seccion" id="proceso">
+            <div class="contenedor">
+                <h2 class="titular">Cómo trabajo</h2>
+                <ol class="proceso">
+                    <li><h3>Me cuentas</h3><p>Por teléfono o por WhatsApp: qué pasa, dónde, y una foto si puedes.</p></li>
+                    <li><h3>Lo valoro</h3><p>Si con la foto no basta, quedamos y voy a verlo.</p></li>
+                    <li><h3>Te paso el presupuesto</h3><p>Con la mano de obra y el material por separado. No empiezo hasta que me dices que sí.</p></li>
+                    <li><h3>Hago el trabajo</h3><p>Lo probamos juntos, recojo y te explico qué he cambiado.</p></li>
+                </ol>
             </div>
         </section>
 
@@ -157,12 +171,48 @@
         <section class="seccion" id="precios">
             <div class="contenedor">
                 <h2 class="titular">Lo que cobro</h2>
+                <p class="entrada">Precios de ejemplo, provisionales. Sirven para hacerse una idea: el presupuesto de verdad te lo doy cuando veo el trabajo.</p>
+                <div class="tabla-caja">
+                    <table class="tabla">
+                        <caption>Mano de obra orientativa, sin material</caption>
+                        <thead>
+                            <tr><th scope="col">Trabajo</th><th scope="col">Tipo</th><th scope="col">Precio de ejemplo</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Instalar una lámpara</th><td>Electricidad</td><td>40 €</td></tr>
+                            <tr><th scope="row">Cambiar un enchufe</th><td>Electricidad</td><td>35 €</td></tr>
+                            <tr><th scope="row">Cambiar un grifo</th><td>Fontanería</td><td>50 €</td></tr>
+                            <tr><th scope="row">Reparar una cisterna</th><td>Fontanería</td><td>45 €</td></tr>
+                            <tr><th scope="row">Desatascar un desagüe</th><td>Fontanería</td><td>60 €</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3>Además del trabajo</h3>
                 <dl class="precios">
-                    <div><dt>Desplazamiento</dt><dd>30 €</dd></div>
-                    <div><dt>Urgencia fuera de horario</dt><dd>+ 50 €</dd></div>
+                    <div><dt>Desplazamiento</dt><dd>30 € (ejemplo)</dd></div>
                     <div><dt>¿Presupuesto antes de empezar?</dt><dd>Sí, sin coste</dd></div>
                     <div><dt>Cómo se paga</dt><dd>Al terminar: efectivo, Bizum o tarjeta</dd></div>
                 </dl>
+            </div>
+        </section>
+
+        <!-- Horario -->
+        <section class="seccion" id="horario">
+            <div class="contenedor">
+                <h2 class="titular">Cuándo me encuentras</h2>
+                <div class="tabla-caja">
+                    <table class="tabla">
+                        <caption>Horario orientativo y provisional. Los festivos cuentan como domingo.</caption>
+                        <thead>
+                            <tr><th scope="col">Día</th><th scope="col">Teléfono y WhatsApp</th><th scope="col">Visitas a domicilio</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Lunes a viernes</th><td>De 8 a 20 h</td><td>De 9 a 19 h, con cita</td></tr>
+                            <tr><th scope="row">Sábado</th><td>De 8 a 20 h</td><td>De 9 a 14 h, con cita</td></tr>
+                            <tr><th scope="row">Domingo</th><td>Cerrado</td><td>Sin visitas</td></tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
         </section>
 
@@ -212,19 +262,40 @@
         <!-- Reseñas -->
         <section class="seccion" id="resenas">
             <div class="contenedor">
-                <h2 class="titular">Reseñas en Google</h2>
+                <h2 class="titular">Lo que cuentan</h2>
                 <div class="resenas-lista">
-                    <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">MG</span><figcaption><b>Marta G.</b><span>Sants</span></figcaption></div><blockquote>«Se me rompió el latiguillo un domingo y en una hora lo tenía arreglado. Me dijo el precio antes de empezar.»</blockquote></figure>
+                    <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">MG</span><figcaption><b>Marta G.</b><span>Sants</span></figcaption></div><blockquote>«Se me rompió el latiguillo un martes y esa misma tarde lo tenía arreglado. Me dijo el precio antes de empezar.»</blockquote></figure>
                     <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">JP</span><figcaption><b>Jordi P.</b><span>Gràcia</span></figcaption></div><blockquote>«Le mandé una foto del termo por WhatsApp y vino ya con la pieza.»</blockquote></figure>
                     <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">LR</span><figcaption><b>Lucía R.</b><span>L&#x27;Hospitalet</span></figcaption></div><blockquote>«Atasco en la cocina resuelto en media hora. Lo dejó todo limpio.»</blockquote></figure>
                     <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">PS</span><figcaption><b>Pere S.</b><span>Badalona</span></figcaption></div><blockquote>«Me explicó por qué goteaba la cisterna y cómo evitar que vuelva a pasar.»</blockquote></figure>
-                    <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">AM</span><figcaption><b>Ana M.</b><span>Eixample</span></figcaption></div><blockquote>«Fuga bajo el fregadero a las 11 de la noche. Contestó al momento y vino.»</blockquote></figure>
+                    <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">AM</span><figcaption><b>Ana M.</b><span>Eixample</span></figcaption></div><blockquote>«Fuga bajo el fregadero un sábado por la mañana. Contestó al momento y vino.»</blockquote></figure>
                     <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">CV</span><figcaption><b>Carlos V.</b><span>Cornellà</span></figcaption></div><blockquote>«Presupuesto claro por WhatsApp y sin sorpresas al pagar.»</blockquote></figure>
                     <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">NT</span><figcaption><b>Núria T.</b><span>Sant Martí</span></figcaption></div><blockquote>«Cambió la bañera por plato de ducha en dos días. Muy limpio.»</blockquote></figure>
                     <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">SL</span><figcaption><b>Sergio L.</b><span>Esplugues</span></figcaption></div><blockquote>«Puntual y amable. Me arregló el grifo de la cocina y el del baño.»</blockquote></figure>
                     <figure class="testimonio"><div class="testimonio-quien"><span class="testimonio-ini" aria-hidden="true">EF</span><figcaption><b>Elena F.</b><span>Sant Adrià</span></figcaption></div><blockquote>«Le llamé por una mancha de humedad y encontró la fuga sin romper media pared.»</blockquote></figure>
                 </div>
-                <p>Reseñas inventadas para la demo: en la web real irán las de la ficha de Google.</p>
+                <p>Proyecto de clase: el negocio, los precios y estas opiniones son ficticios.</p>
+            </div>
+        </section>
+
+        <!-- Colaboradores -->
+        <section class="seccion" id="colaboradores">
+            <div class="contenedor">
+                <h2 class="titular">Gente de la familia</h2>
+                <p class="entrada">Lo que yo no hago, lo hacen ellos.</p>
+                <div class="colaboradores">
+                    <article>
+                        <h3>Persianas Paco</h3>
+                        <p>Instala y repara persianas, toldos y mosquiteras a medida.</p>
+                        <p><a href="https://la-web-de-mi-brother-in-law.vercel.app">Ver la web de Persianas Paco</a></p>
+                    </article>
+                    <article>
+                        <h3>El hermanastro</h3>
+                        <p>Cantautor. Convierte historias de familia en canciones.</p>
+                        <p><a href="https://la-web-del-hermanastro.vercel.app">Conocer la música del hermanastro</a></p>
+                    </article>
+                </div>
+                <p class="colaboradores-nota">Colaboración ficticia entre proyectos de clase, sin patrocinio real.</p>
             </div>
         </section>
 
@@ -246,7 +317,6 @@
                         <img class="foto" src="img/krillin.jpeg" alt="Fontanero reparando una tubería bajo un fregadero" width="864" height="1152">
                     </picture>
                     <p>Soy Jordi, el primo. El teléfono lo cojo yo y a tu casa voy yo. Te explico qué ha pasado y cómo evitar que vuelva a pasar.</p>
-                    <p>Instalador autorizado nº 000000 (ejemplo)</p>
                 </div>
             </div>
         </section>
@@ -255,10 +325,12 @@
         <section class="seccion" id="preguntas">
             <div class="contenedor">
                 <h2 class="titular">Preguntas</h2>
-                <details class="pregunta"><summary>Tengo una fuga ahora mismo. ¿Qué hago mientras llegas?</summary><p>Cierra la llave de paso general, que suele estar junto al contador o en la cocina. Si el agua llega a enchufes o aparatos, baja el interruptor general de la luz. Luego llámame.</p></details>
-                <details class="pregunta"><summary>¿Cobras el desplazamiento?</summary><p>Sí, 30 €. Si hacemos la reparación, ya va incluido en el precio.</p></details>
-                <details class="pregunta"><summary>¿Vienes por la noche o en fin de semana?</summary><p>Sí, para urgencias. Fuera de horario hay un recargo de 50 €, y te lo digo antes de ir.</p></details>
-                <details class="pregunta"><summary>¿Me das factura?</summary><p>Sí, siempre. Y si lo necesitas para el seguro, te preparo el informe con fotos.</p></details>
+                <details class="pregunta"><summary>¿Hace falta que vengas a verlo?</summary><p>Depende. Con una foto y dos líneas muchas veces ya sé qué es. Si no se ve bien o hay que abrir algo, hace falta una visita para valorarlo.</p></details>
+                <details class="pregunta"><summary>¿Qué te tengo que contar cuando te escriba?</summary><p>Qué falla, desde cuándo, en qué zona vives y qué piso es. Si puedes, manda una foto de cerca y otra de lejos. Si es un aparato, añade la marca y el modelo.</p></details>
+                <details class="pregunta"><summary>¿Cómo preparas el presupuesto?</summary><p>Separo la mano de obra del material y te explico qué incluye cada parte. Lo hablamos antes de empezar, y si por el camino aparece otra cosa, paro y te lo cuento.</p></details>
+                <details class="pregunta"><summary>¿Y si no sé si es cosa de luz o de agua?</summary><p>Cuéntame lo que ves u oyes y ya está. Hago las dos cosas, así que no tienes que saberlo tú.</p></details>
+                <details class="pregunta"><summary>Tengo una fuga. ¿Qué hago mientras tanto?</summary><p>Cierra la llave de paso general, que suele estar junto al contador o en la cocina. No toques enchufes ni aparatos mojados. Luego llámame.</p></details>
+                <details class="pregunta"><summary>¿Tengo que preparar algo antes de la visita?</summary><p>Deja libre la zona de trabajo: vacía el armario de debajo del fregadero o aparta los muebles. Si hay que cortar el agua de la finca, avisa antes a los vecinos.</p></details>
             </div>
         </section>
 
@@ -267,7 +339,7 @@
             <div class="contenedor">
                 <h2 class="titular">¿Te cae agua? Llámame.</h2>
                 <div class="botones">
-                    <a class="boton boton-llamar" href="tel:+34000000000" aria-label="Llamar al 000 000 000"><span class="numero">000 000 000</span></a>
+                    <a class="boton boton-llamar" href="tel:+34000000000"><span class="numero">Llamar ahora</span></a>
                     <a class="boton boton-wa" href="https://wa.me/34000000000?text=Hola%2C%20tengo%20una%20aver%C3%ADa.%20Te%20mando%20una%20foto%3A">WhatsApp con foto</a>
                 </div>
             </div>
@@ -290,7 +362,7 @@
             <p class="oferta-texto">en tu primera reparación</p>
             <p class="oferta-cond">En mano de obra, hasta el 31/01. Dilo al llamar o pídelo por WhatsApp.</p>
             <div class="botones">
-                <a class="boton boton-llamar" href="tel:+34000000000">Llamar · 000 000 000</a>
+                <a class="boton boton-llamar" href="tel:+34000000000">Llamar ahora</a>
                 <a class="boton boton-wa" href="https://wa.me/34000000000?text=Hola%2C%20quiero%20el%2025%20%25%20de%20descuento%20en%20mi%20primera%20reparaci%C3%B3n.">Pedirlo por WhatsApp</a>
             </div>
         </div>
