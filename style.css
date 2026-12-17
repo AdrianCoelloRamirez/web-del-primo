@@ -203,8 +203,13 @@ a { color: inherit; }
 .cierre .ph { outline-color: #E9A877; }
 
 .pie { padding: 28px 0 36px; font-size: 14px; color: var(--tinta-2); }
-.pie a { display: inline-block; padding: 12px 4px; }
-.pie .contenedor { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
+.pie a { display: inline-block; padding: 3px 0; }
+.pie .contenedor { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 40px; }
+.pie-bloque { flex: 1 1 200px; }
+.pie-bloque b { font-size: 16px; color: var(--tinta); }
+.pie-bloque p { margin: 8px 0 0; max-width: 32ch; }
+.pie-bloque ul { margin: 6px 0 0; padding: 0; list-style: none; }
+.pie-nota { flex: 1 1 100%; margin: 0; padding-top: 14px; border-top: 1px solid var(--linea-2); }
 
 /* ---------- barra fija en móvil ---------- */
 .barra {
