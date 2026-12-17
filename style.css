@@ -170,6 +170,14 @@ a { color: inherit; }
 .pregunta[open] summary::after { transform: rotate(45deg); }
 .pregunta p { margin: 0 0 18px; max-width: 60ch; }
 
+/* ---------- página de consejos ---------- */
+.consejos-volver { display: inline-flex; align-items: center; min-height: 44px; }
+.consejos-titulo { margin: 12px 0 16px; font-size: clamp(40px, 9vw, 68px); }
+.consejo { max-width: 62ch; padding: 22px 0; border-top: 1px solid var(--linea-2); }
+.seccion .consejo h2 { margin: 0 0 10px; font-size: 22px; }
+.seccion .consejo h2::after { content: none; }
+.consejo p { margin: 0 0 8px; }
+
 .cierre { background: var(--tinta); color: #fff; border-bottom: 0; }
 .cierre .boton-llamar { background: #fff; color: var(--tinta); border-color: #fff; --agua-relleno: #CFE0EE; }
 .cierre .boton-wa { background: transparent; color: #fff; border-color: #fff; --agua-relleno: #2A5683; }
