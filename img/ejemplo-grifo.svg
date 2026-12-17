@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260"><title>Grifo sobre un lavabo</title><defs><pattern id="c" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#16324F" stroke-opacity=".09"/></pattern></defs><rect width="400" height="260" fill="#F4EFE6"/><rect width="400" height="260" fill="url(#c)"/>
-<path d="M60 168H340L314 232H86Z" fill="#fff" stroke="#16324F" stroke-width="4" stroke-linejoin="round"/><path d="M40 168H360" stroke="#16324F" stroke-width="7"/>
-<path d="M150 165V104a34 34 0 0 1 34-34h22a34 34 0 0 1 34 34v12" fill="none" stroke="#16324F" stroke-width="24"/><path d="M150 165V104a34 34 0 0 1 34-34h22a34 34 0 0 1 34 34v8" fill="none" stroke="#EAE3D6" stroke-width="16"/>
-<path d="M134 150h32v15h-32z" fill="#16324F"/><path d="M160 70L122 44" stroke="#B4622D" stroke-width="10" stroke-linecap="round"/>
-<path d="M240 120V165" stroke="#2B6FA8" stroke-width="9"/><path d="M200 234V260" stroke="#16324F" stroke-width="12"/>
-</svg>
